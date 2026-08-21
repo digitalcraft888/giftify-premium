@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giftify — Personalised Luxury Gifts for Every Occasion | Gifts Made to Mean More</title>
+<meta name="description" content="Discover thoughtfully curated, personalised luxury gifts — engraved watches, fine jewellery, keepsakes & more. Free shipping over $70, 14-day returns & secure checkout. Gifts made to mean more.">
+<meta name="keywords" content="personalised gifts, luxury gifts, engraved watches, custom jewellery, anniversary gifts, birthday gifts, gifts for her, gifts for him, keepsake gifts">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#12100c">
+<link rel="canonical" href="https://giftifygifts.com/">
+
+<!-- Open Graph / Social -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Giftify">
+<meta property="og:title" content="Giftify — Personalised Luxury Gifts That Mean More">
+<meta property="og:description" content="Thoughtfully curated, personalised luxury gifts for every occasion. Free shipping over $70 · 14-day returns · Secure checkout.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta property="og:url" content="https://giftifygifts.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Giftify — Personalised Luxury Gifts That Mean More">
+<meta name="twitter:description" content="Thoughtfully curated, personalised luxury gifts for every occasion.">
+<meta name="twitter:image" content="assets/hero.jpg">
+
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<!-- SEO: Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Giftify",
+  "description": "Personalised luxury gifts for every occasion — engraved watches, fine jewellery and keepsakes.",
+  "url": "https://giftifygifts.com/",
+  "logo": "https://giftifygifts.com/assets/logo.png",
+  "image": "https://giftifygifts.com/assets/hero.jpg",
+  "email": "support@giftifygifts.com",
+  "priceRange": "$$",
+  "paymentAccepted": "Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, Shop Pay",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "2148"
+  },
+  "sameAs": [
+    "https://www.facebook.com/giftifygifts",
+    "https://www.instagram.com/giftifygifts"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Giftify",
+  "url": "https://giftifygifts.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://giftifygifts.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ================= ANNOUNCEMENT BAR ================= -->
+<div class="announce" id="announce">
+  <div class="announce__track" aria-live="polite">
+    <span class="announce__item">✦ Free Express Shipping on orders over <strong>$70</strong></span>
+    <span class="announce__sep">•</span>
+    <span class="announce__item">🎁 <strong>Summer Sale</strong> — Up to <strong>58% Off</strong> ends in <span id="announceTimer" class="announce__timer">--:--:--</span></span>
+    <span class="announce__sep">•</span>
+    <span class="announce__item">✦ Complimentary Gift Wrapping & Personalised Note</span>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <button class="header__burger" id="burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="#" class="header__logo" aria-label="Giftify home">
+      <img src="assets/logo.png" alt="Giftify — personalised luxury gifts" width="52" height="52">
+      <span class="header__logo-text">Giftify</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#bestsellers">Best Sellers</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#recipients">For Him &amp; Her</a>
+      <a href="#story">Our Craft</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg></button>
+      <button class="icon-btn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button>
+      <button class="icon-btn icon-btn--cart" id="cartBtn" aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero__media">
+    <img src="assets/hero.jpg" alt="A couple sharing a heartfelt personalised gift" fetchpriority="high">
+    <div class="hero__scrim"></div>
+  </div>
+  <div class="hero__content">
+    <p class="hero__eyebrow reveal">Gifts Made to Mean More</p>
+    <h1 class="hero__title reveal">Give Them Something<br><em>They'll Treasure Forever</em></h1>
+    <p class="hero__sub reveal">From engraved keepsakes to fine personalised jewellery — every gift is curated, crafted and wrapped to turn a moment into a memory.</p>
+    <div class="hero__cta reveal">
+      <a href="#bestsellers" class="btn btn--gold">Shop Best Sellers</a>
+      <a href="#occasions" class="btn btn--ghost">Find the Perfect Gift →</a>
+    </div>
+    <div class="hero__proof reveal">
+      <div class="stars" aria-label="Rated 4.9 out of 5">★★★★★</div>
+      <span><strong>4.9/5</strong> from 2,100+ happy gifters</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST BAR ================= -->
+<section class="trustbar" aria-label="Why shop with Giftify">
+  <div class="trustbar__inner">
+    <div class="trustbar__item">
+      <svg viewBox="0 0 24 24"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg>
+      <div><strong>Free Express Shipping</strong><span>On all orders over $70</span></div>
+    </div>
+    <div class="trustbar__item">
+      <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+      <div><strong>100% Secure Checkout</strong><span>Encrypted &amp; protected</span></div>
+    </div>
+    <div class="trustbar__item">
+      <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/></svg>
+      <div><strong>Easy 14-Day Returns</strong><span>Love it or send it back</span></div>
+    </div>
+    <div class="trustbar__item">
+      <svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 0 1 4 4v3a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4z"/><path d="M5 20c1-3 4-4 7-4s6 1 7 4"/></svg>
+      <div><strong>24/7 Human Support</strong><span>Real people, real care</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OCCASIONS ================= -->
+<section class="section" id="occasions">
+  <div class="section__head reveal">
+    <p class="eyebrow">Shop by Moment</p>
+    <h2 class="h2">The Right Gift for Every Occasion</h2>
+    <p class="lead">Whatever you're celebrating, we've curated something unforgettable.</p>
+  </div>
+  <div class="occasions">
+    <a href="#bestsellers" class="occasion reveal" style="--img:url('assets/products/necklace-soulmate.jpg')">
+      <span class="occasion__label">Anniversary</span></a>
+    <a href="#bestsellers" class="occasion reveal" style="--img:url('assets/products/watch-mens.jpg')">
+      <span class="occasion__label">For Him</span></a>
+    <a href="#bestsellers" class="occasion reveal" style="--img:url('assets/products/blanket-daughter.jpg')">
+      <span class="occasion__label">Birthday</span></a>
+    <a href="#bestsellers" class="occasion reveal" style="--img:url('assets/products/necklace-loveknot.jpg')">
+      <span class="occasion__label">For Her</span></a>
+    <a href="#bestsellers" class="occasion reveal" style="--img:url('assets/products/journal-wife.jpg')">
+      <span class="occasion__label">Wedding</span></a>
+    <a href="#bestsellers" class="occasion reveal" style="--img:url('assets/products/mug-grandpaw.jpg')">
+      <span class="occasion__label">Just Because</span></a>
+  </div>
+</section>
+
+<!-- ================= URGENCY / OFFER BAND ================= -->
+<section class="offer" id="offer">
+  <div class="offer__inner">
+    <div class="offer__text">
+      <p class="eyebrow eyebrow--light">Limited-Time Summer Event</p>
+      <h2 class="offer__title">Up to <span>58% Off</span> Best-Selling Keepsakes</h2>
+      <p class="offer__sub">Our most-loved personalised gifts, at their lowest prices of the season. When they're gone, they're gone.</p>
+    </div>
+    <div class="offer__timer">
+      <p class="offer__timer-label">Sale ends in</p>
+      <div class="countdown" id="countdown">
+        <div class="cd"><span id="cdDays">00</span><small>Days</small></div>
+        <div class="cd"><span id="cdHours">00</span><small>Hrs</small></div>
+        <div class="cd"><span id="cdMins">00</span><small>Min</small></div>
+        <div class="cd"><span id="cdSecs">00</span><small>Sec</small></div>
+      </div>
+      <a href="#bestsellers" class="btn btn--gold btn--block">Claim the Deal</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEST SELLERS ================= -->
+<section class="section" id="bestsellers">
+  <div class="section__head reveal">
+    <p class="eyebrow">Loved by Thousands</p>
+    <h2 class="h2">This Season's Best Sellers</h2>
+    <p class="lead">Handpicked favourites our customers can't stop gifting.</p>
+  </div>
+  <div class="grid" id="productGrid"><!-- JS injects product cards --></div>
+  <div class="section__cta reveal">
+    <a href="#" class="btn btn--dark">View All Gifts</a>
+  </div>
+</section>
+
+<!-- ================= STORY / CRAFT ================= -->
+<section class="story" id="story">
+  <div class="story__media reveal">
+    <img src="assets/lifestyle-1.jpg" alt="Beautifully wrapped Giftify gift box">
+    <div class="story__badge">
+      <span class="story__badge-num">10,000+</span>
+      <span class="story__badge-txt">Gifts delivered with love</span>
+    </div>
+  </div>
+  <div class="story__content reveal">
+    <p class="eyebrow">The Giftify Difference</p>
+    <h2 class="h2">Not Just a Gift.<br>A Feeling They Keep.</h2>
+    <p>Anyone can send a present. We help you send a <em>moment</em>. Every piece is thoughtfully sourced, quality-checked by hand, and finished with premium wrapping and a personalised note — so it feels special from the very first glance.</p>
+    <ul class="story__list">
+      <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg> Premium, quality-checked craftsmanship</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg> Free personalised message with every order</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg> Luxury gift wrapping, ready to give</li>
+      <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg> Money-back happiness guarantee</li>
+    </ul>
+    <a href="#bestsellers" class="btn btn--dark">Explore the Collection</a>
+  </div>
+</section>
+
+<!-- ================= RECIPIENTS ================= -->
+<section class="section section--tint" id="recipients">
+  <div class="section__head reveal">
+    <p class="eyebrow">Shop by Recipient</p>
+    <h2 class="h2">Someone Special in Mind?</h2>
+  </div>
+  <div class="recipients">
+    <a href="#bestsellers" class="recipient reveal"><img src="assets/products/watch-mens.jpg" alt="Gifts for Him"><span>For Him</span></a>
+    <a href="#bestsellers" class="recipient reveal"><img src="assets/products/necklace-soulmate.jpg" alt="Gifts for Her"><span>For Her</span></a>
+    <a href="#bestsellers" class="recipient reveal"><img src="assets/products/blanket-daughter.jpg" alt="Gifts for Daughter"><span>For Daughter</span></a>
+    <a href="#bestsellers" class="recipient reveal"><img src="assets/products/mug-grandpaw.jpg" alt="Gifts for Grandparents"><span>Grandparents</span></a>
+    <a href="#bestsellers" class="recipient reveal"><img src="assets/products/wallet-son.jpg" alt="Gifts for Son"><span>For Son</span></a>
+  </div>
+</section>
+
+<!-- ================= GUARANTEE ================= -->
+<section class="guarantee">
+  <div class="guarantee__inner reveal">
+    <div class="guarantee__seal">
+      <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+    </div>
+    <div>
+      <h2 class="h2">Our Happiness Guarantee</h2>
+      <p>If your gift doesn't bring a smile, we'll make it right — or refund every cent within 14 days. Thoughtful gifting should never be a risk.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section" id="reviews">
+  <div class="section__head reveal">
+    <p class="eyebrow">★★★★★ 4.9 / 5 · 2,100+ Reviews</p>
+    <h2 class="h2">Loved by Gifters Everywhere</h2>
+  </div>
+  <div class="reviews">
+    <figure class="review reveal">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The engraved watch arrived in the most beautiful box — my husband actually teared up. The quality feels far more expensive than what I paid."</blockquote>
+      <figcaption><span class="review__name">Amanda R.</span><span class="review__verified">✓ Verified Buyer</span></figcaption>
+    </figure>
+    <figure class="review reveal">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Ordered the soulmate necklace for our anniversary. Fast shipping, gorgeous packaging and the personalised note was the sweetest touch. Will order again."</blockquote>
+      <figcaption><span class="review__name">Daniel K.</span><span class="review__verified">✓ Verified Buyer</span></figcaption>
+    </figure>
+    <figure class="review reveal">
+      <div class="stars">★★★★★</div>
+      <blockquote>"I'm so picky with gifts and this exceeded every expectation. It felt luxurious from the unboxing to the gift itself. Genuinely impressed."</blockquote>
+      <figcaption><span class="review__name">Priya S.</span><span class="review__verified">✓ Verified Buyer</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <div class="newsletter__inner reveal">
+    <p class="eyebrow eyebrow--light">Join the Inner Circle</p>
+    <h2 class="newsletter__title">Get <span>10% Off</span> Your First Gift</h2>
+    <p>Be first to shop new arrivals, private offers and gifting inspiration — straight to your inbox.</p>
+    <form class="newsletter__form" id="newsletterForm" novalidate>
+      <input type="email" id="newsletterEmail" placeholder="Enter your email address" aria-label="Email address" required>
+      <button type="submit" class="btn btn--gold">Unlock 10% Off</button>
+    </form>
+    <p class="newsletter__note" id="newsletterNote">No spam, ever. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="#" class="header__logo header__logo--footer">
+        <img src="assets/logo.png" alt="Giftify" width="48" height="48">
+        <span class="header__logo-text">Giftify</span>
+      </a>
+      <p>Gifts made to mean more. Thoughtfully curated, personalised and wrapped with love for life's most important moments.</p>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/giftifygifts" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1z"/></svg></a>
+        <a href="https://www.instagram.com/giftifygifts" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h3>Shop</h3>
+      <a href="#bestsellers">Best Sellers</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#recipients">For Him &amp; Her</a>
+      <a href="#bestsellers">New Arrivals</a>
+    </div>
+    <div class="footer__col">
+      <h3>Help</h3>
+      <a href="mailto:support@giftifygifts.com">Contact Us</a>
+      <a href="#">Shipping Policy</a>
+      <a href="#">Refund Policy</a>
+      <a href="#">Track My Order</a>
+    </div>
+    <div class="footer__col">
+      <h3>Company</h3>
+      <a href="#story">Our Story</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#reviews">Reviews</a>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <p>© 2026 Giftify. All rights reserved. · <a href="mailto:support@giftifygifts.com">support@giftifygifts.com</a></p>
+    <div class="footer__pay" aria-label="Accepted payment methods">
+      <span>VISA</span><span>Mastercard</span><span>AMEX</span><span>PayPal</span><span>Apple&nbsp;Pay</span><span>G&nbsp;Pay</span><span>Shop&nbsp;Pay</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING: SOCIAL PROOF TOAST ================= -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <img id="toastImg" src="assets/products/watch-mens.jpg" alt="">
+  <div class="toast__body">
+    <p id="toastText"><strong>Someone in New York</strong> just bought this</p>
+    <span id="toastTime">2 minutes ago · Verified</span>
+  </div>
+</div>
+
+<!-- ================= FLOATING: FREE SHIPPING BAR ================= -->
+<div class="shipbar" id="shipbar">
+  <p id="shipbarText">You're <strong>$70</strong> away from <strong>free shipping!</strong></p>
+  <div class="shipbar__track"><div class="shipbar__fill" id="shipbarFill"></div></div>
+</div>
+
+<!-- ================= FLOATING: BACK TO TOP ================= -->
+<button class="totop" id="toTop" aria-label="Back to top">↑</button>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="drawer-scrim" id="drawerScrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer__head">
+    <h3>Your Gift Bag</h3>
+    <button class="icon-btn" id="drawerClose" aria-label="Close cart">✕</button>
+  </div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot" id="drawerFoot">
+    <div class="drawer__row"><span>Subtotal</span><strong id="drawerTotal">$0</strong></div>
+    <p class="drawer__ship" id="drawerShip"></p>
+    <a href="#" class="btn btn--gold btn--block">Secure Checkout →</a>
+    <p class="drawer__trust">🔒 Encrypted &amp; secure · 14-day returns</p>
+  </div>
+</aside>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
